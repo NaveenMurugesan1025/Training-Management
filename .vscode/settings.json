@@ -1,0 +1,17 @@
+{
+  "name": "Training Management",
+  "version": "1.0.0",
+  "description": "Training Management Web Application - React",
+  "private": true,
+  "sideBar": [
+    {
+      "label": "Getting Started",
+      "items": [
+        {
+          "label": "Installation",
+          "file": "README.md"
+        }
+      ]
+    }
+  ]
+}
